@@ -1,0 +1,20 @@
+[package]
+name = "starrail-calc"
+version = "0.1.0"
+edition = "2021"
+description = "崩坏星穹铁道伤害计算器"
+
+[lib]
+name = "starrail_calc_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", default-features = false, features = ["devtools", "wry"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+starrail-types = { path = "../crates/starrail-types" }
+starrail-data = { path = "../crates/starrail-data" }
+starrail-engine = { path = "../crates/starrail-engine" }

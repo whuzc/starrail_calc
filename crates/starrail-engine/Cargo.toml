@@ -1,0 +1,13 @@
+[package]
+name = "starrail-engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+starrail-types = { path = "../starrail-types" }
+starrail-data = { path = "../starrail-data" }
+
+[dev-dependencies]
+approx = "0.5"

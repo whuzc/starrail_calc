@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.codegraph/
+.gradle-home/
+
+# Build output
+dist/
+target/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Tauri
+src-tauri/gen/android/app/debug.keystore
+src-tauri/gen/android/app/keystore.properties
+src-tauri/gen/android/app/build/
+src-tauri/gen/android/build/
+src-tauri/gen/android/.gradle/
+src-tauri/gen/android/app/src/main/jniLibs/
+src-tauri/gen/android/local.properties
+
+# Private source data and local agent material
+database/
+searchdata/
+.claude/
+.agents/
+memorials/
+release-assets/
+
+# Local development logs
+.vite-dev.log
+.vite-dev.err.log
+
+# OS
+.DS_Store
+Thumbs.db

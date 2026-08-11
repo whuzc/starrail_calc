@@ -1,0 +1,3089 @@
+{
+  "characters": [
+    {
+      "id": "baiE",
+      "name": "白厄",
+      "element": "Physical",
+      "path": "Destruction",
+      "level": 80,
+      "base_stats": {
+        "base_attack": 582.0,
+        "base_hp": 1436.0,
+        "base_def": 703.0,
+        "base_speed": 94.0,
+        "base_crit_rate": 0.05,
+        "base_crit_dmg": 0.5,
+        "energy_cap": 0.0
+      },
+      "skills": [
+        {
+          "id": "baiE_basic",
+          "name": "创生•血棘渡亡",
+          "tag": "Basic",
+          "hits": [
+            {
+              "id": "baiE_basic_main",
+              "label": "主目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 250.0,
+              "target_type": "Blast",
+              "target_count": 1
+            },
+            {
+              "id": "baiE_basic_adjacent",
+              "label": "相邻目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 75.0,
+              "target_type": "Blast",
+              "target_count": 2
+            }
+          ]
+        },
+        {
+          "id": "baiE_basic_e3",
+          "name": "创生•血棘渡亡(3命)",
+          "tag": "Basic",
+          "hits": [
+            {
+              "id": "baiE_basic_e3_main",
+              "label": "主目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 250.0,
+              "target_type": "Blast",
+              "target_count": 1,
+              "final_multiplier": 1.1
+            },
+            {
+              "id": "baiE_basic_e3_adjacent",
+              "label": "相邻目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 75.0,
+              "target_type": "Blast",
+              "target_count": 2,
+              "final_multiplier": 1.1
+            }
+          ]
+        },
+        {
+          "id": "baiE_skill1",
+          "name": "灾厄•弑魂焚诏",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "baiE_skill1_aoe",
+              "label": "全体攻击",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 80.0,
+              "target_type": "Aoe",
+              "target_count": 5
+            },
+            {
+              "id": "baiE_skill1_random",
+              "label": "随机弹射×4",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 60.0,
+              "target_type": "Bounce",
+              "target_count": 4
+            }
+          ]
+        },
+        {
+          "id": "baiE_skill1_e4",
+          "name": "灾厄•弑魂焚诏(4命)",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "baiE_skill1_e4_aoe",
+              "label": "全体攻击",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 112.0,
+              "target_type": "Aoe",
+              "target_count": 5
+            },
+            {
+              "id": "baiE_skill1_e4_random",
+              "label": "随机弹射×4",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 84.0,
+              "target_type": "Bounce",
+              "target_count": 4
+            }
+          ]
+        },
+        {
+          "id": "baiE_skill1_e5",
+          "name": "灾厄•弑魂焚诏(5命)",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "baiE_skill1_e5_aoe",
+              "label": "全体攻击",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 123.2,
+              "target_type": "Aoe",
+              "target_count": 5
+            },
+            {
+              "id": "baiE_skill1_e5_random",
+              "label": "随机弹射×4",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 92.4,
+              "target_type": "Bounce",
+              "target_count": 4
+            }
+          ]
+        },
+        {
+          "id": "baiE_skill2",
+          "name": "支柱•死星天裁",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "baiE_skill2_random",
+              "label": "随机弹射×16",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 45.0,
+              "target_type": "Bounce",
+              "target_count": 16
+            },
+            {
+              "id": "baiE_skill2_shared",
+              "label": "全体均分",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "AoeSplit",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "baiE_skill2_e5",
+          "name": "支柱•死星天裁(5命)",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "baiE_skill2_e5_random",
+              "label": "随机弹射×16",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 49.5,
+              "target_type": "Bounce",
+              "target_count": 16
+            },
+            {
+              "id": "baiE_skill2_e5_shared",
+              "label": "全体均分",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 495.0,
+              "target_type": "AoeSplit",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "baiE_ult",
+          "name": "永劫燔世，其将背负",
+          "tag": "Ultimate",
+          "hits": [
+            {
+              "id": "baiE_ult_hit",
+              "label": "全体均分",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 960.0,
+              "target_type": "AoeSplit",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "baiE_ult_e3",
+          "name": "永劫燔世，其将背负(3命)",
+          "tag": "Ultimate",
+          "hits": [
+            {
+              "id": "baiE_ult_e3_hit",
+              "label": "全体均分",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 960.0,
+              "target_type": "AoeSplit",
+              "target_count": 1,
+              "final_multiplier": 1.1
+            }
+          ]
+        }
+      ],
+      "self_buffs": [
+        {
+          "effect_type": "CritDmg",
+          "value": 0.3
+        },
+        {
+          "effect_type": "Speed",
+          "value": 5.0
+        },
+        {
+          "effect_type": "CritRate",
+          "value": 0.12
+        },
+        {
+          "effect_type": "CritDmg",
+          "value": 0.373
+        },
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.5
+        },
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.8
+        },
+        {
+          "effect_type": "HpPercent",
+          "value": 2.7
+        }
+      ],
+      "eidolons": [
+        {
+          "id": "baiE_e1",
+          "name": "火与光，善恶的化身",
+          "description": "暴击伤害提高50%",
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.5
+            }
+          ]
+        },
+        {
+          "id": "baiE_e2",
+          "name": "天与地，世间的泡沫",
+          "description": "抗性穿透提高20%",
+          "effects": [
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.2
+            }
+          ]
+        },
+        {
+          "id": "baiE_e3",
+          "name": "几重寂静深埋归墟",
+          "description": "普攻和终结技伤害变为110%——开启后使用下方3命版本技能",
+          "effects": []
+        },
+        {
+          "id": "baiE_e4",
+          "name": "多少泰坦面目模糊",
+          "description": "灾厄•弑魂焚诏倍率提升(全体112%/弹射84%)——开启后使用下方4命版本技能",
+          "effects": []
+        },
+        {
+          "id": "baiE_e5",
+          "name": "永劫时针，三千万转",
+          "description": "灾厄&支柱伤害×110%——开启后使用下方5命版本技能，命运•此躯即神强化",
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.08
+            },
+            {
+              "effect_type": "HpPercent",
+              "value": 0.27
+            }
+          ]
+        },
+        {
+          "id": "baiE_e6",
+          "name": "亘古长升，蚀火残阳",
+          "description": "支柱•死星天裁额外造成本次总伤36%的真实伤害",
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.36
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "element": "Quantum",
+      "path": "Hunt",
+      "level": 80,
+      "base_stats": {
+        "base_attack": 621.0,
+        "base_hp": 1164.0,
+        "base_def": 485.0,
+        "base_speed": 105.0,
+        "base_crit_rate": 0.05,
+        "base_crit_dmg": 0.5,
+        "energy_cap": 220.0
+      },
+      "skills": [
+        {
+          "id": "archer_basic",
+          "name": "干将•莫邪",
+          "tag": "Basic",
+          "hits": [
+            {
+              "id": "archer_basic_hit",
+              "label": "主目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 100.0,
+              "target_type": "Single",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "archer_skill",
+          "name": "伪•螺旋剑（第1-3箭）",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "archer_skill_arrow1",
+              "label": "第1箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 0.0
+            },
+            {
+              "id": "archer_skill_arrow2",
+              "label": "第2箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 1.0
+            },
+            {
+              "id": "archer_skill_arrow3",
+              "label": "第3箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.0
+            }
+          ]
+        },
+        {
+          "id": "archer_skill_total",
+          "name": "伪•螺旋剑（五箭总计）",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "archer_skill_total_arrow1",
+              "label": "第1箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 0.0
+            },
+            {
+              "id": "archer_skill_total_arrow2",
+              "label": "第2箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 1.0
+            },
+            {
+              "id": "archer_skill_total_arrow3",
+              "label": "第3箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.0
+            },
+            {
+              "id": "archer_skill_total_arrow4",
+              "label": "第4箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.0
+            },
+            {
+              "id": "archer_skill_total_arrow5",
+              "label": "第5箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 360.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.0
+            }
+          ]
+        },
+        {
+          "id": "archer_skill_e3",
+          "name": "伪•螺旋剑（3命，第1-3箭）",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "archer_skill_e3_arrow1",
+              "label": "第1箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 0.0
+            },
+            {
+              "id": "archer_skill_e3_arrow2",
+              "label": "第2箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 1.2
+            },
+            {
+              "id": "archer_skill_e3_arrow3",
+              "label": "第3箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.4
+            }
+          ]
+        },
+        {
+          "id": "archer_skill_total_e3",
+          "name": "伪•螺旋剑（3命，五箭总计）",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "archer_skill_total_e3_arrow1",
+              "label": "第1箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 0.0
+            },
+            {
+              "id": "archer_skill_total_e3_arrow2",
+              "label": "第2箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 1.2
+            },
+            {
+              "id": "archer_skill_total_e3_arrow3",
+              "label": "第3箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.4
+            },
+            {
+              "id": "archer_skill_total_e3_arrow4",
+              "label": "第4箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.4
+            },
+            {
+              "id": "archer_skill_total_e3_arrow5",
+              "label": "第5箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.4
+            }
+          ]
+        },
+        {
+          "id": "archer_skill_e6",
+          "name": "伪•螺旋剑（6命，第1-4箭）",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "archer_skill_e6_arrow1",
+              "label": "第1箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 0.0
+            },
+            {
+              "id": "archer_skill_e6_arrow2",
+              "label": "第2箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 1.2
+            },
+            {
+              "id": "archer_skill_e6_arrow3",
+              "label": "第3箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.4
+            },
+            {
+              "id": "archer_skill_e6_arrow4",
+              "label": "第4箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 3.6
+            }
+          ]
+        },
+        {
+          "id": "archer_skill_total_e6",
+          "name": "伪•螺旋剑（6命，五箭总计）",
+          "tag": "Skill",
+          "hits": [
+            {
+              "id": "archer_skill_total_e6_arrow1",
+              "label": "第1箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 0.0
+            },
+            {
+              "id": "archer_skill_total_e6_arrow2",
+              "label": "第2箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 1.2
+            },
+            {
+              "id": "archer_skill_total_e6_arrow3",
+              "label": "第3箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 2.4
+            },
+            {
+              "id": "archer_skill_total_e6_arrow4",
+              "label": "第4箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 3.6
+            },
+            {
+              "id": "archer_skill_total_e6_arrow5",
+              "label": "第5箭",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 450.0,
+              "target_type": "Single",
+              "target_count": 1,
+              "damage_bonus": 3.6
+            }
+          ]
+        },
+        {
+          "id": "archer_ult",
+          "name": "无限剑制",
+          "tag": "Ultimate",
+          "hits": [
+            {
+              "id": "archer_ult_hit",
+              "label": "主目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 1000.0,
+              "target_type": "Single",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "archer_ult_e5",
+          "name": "无限剑制（5命）",
+          "tag": "Ultimate",
+          "hits": [
+            {
+              "id": "archer_ult_e5_hit",
+              "label": "主目标",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 1200.0,
+              "target_type": "Single",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "archer_talent",
+          "name": "心眼（真）",
+          "tag": "FollowUp",
+          "hits": [
+            {
+              "id": "archer_talent_hit",
+              "label": "追加攻击",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 200.0,
+              "target_type": "Single",
+              "target_count": 1
+            }
+          ]
+        },
+        {
+          "id": "archer_talent_e5",
+          "name": "心眼（真）（5命）",
+          "tag": "FollowUp",
+          "hits": [
+            {
+              "id": "archer_talent_e5_hit",
+              "label": "追加攻击",
+              "damage_type": "Direct",
+              "base_stat_type": "Attack",
+              "multiplier": 250.0,
+              "target_type": "Single",
+              "target_count": 1
+            }
+          ]
+        }
+      ],
+      "self_buffs": [
+        {
+          "effect_type": "CritDmg",
+          "value": 1.2
+        },
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.18
+        },
+        {
+          "effect_type": "CritRate",
+          "value": 0.067
+        },
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.224
+        }
+      ],
+      "eidolons": [
+        {
+          "id": "archer_e1",
+          "name": "未曾触及的理想",
+          "description": "单个回合内施放3次战技后恢复2个战技点（不参与伤害计算）",
+          "effects": []
+        },
+        {
+          "id": "archer_e2",
+          "name": "未能实现的幸福",
+          "description": "使敌方量子属性抗性降低20%，并添加量子属性弱点；添加弱点不改变原有量子抗性",
+          "effects": []
+        },
+        {
+          "id": "archer_e3",
+          "name": "难为凡庸的意气",
+          "description": "战技倍率变为450%，回路连接每层战技增伤变为120%，普攻倍率变为130%",
+          "effects": []
+        },
+        {
+          "id": "archer_e4",
+          "name": "难称英雄的一生",
+          "description": "终结技伤害提高150%",
+          "effects": [
+            {
+              "effect_type": "UltimateDamage",
+              "value": 1.5
+            }
+          ]
+        },
+        {
+          "id": "archer_e5",
+          "name": "无铭孤影的守望",
+          "description": "终结技倍率变为1200%，心眼（真）倍率变为250%",
+          "effects": []
+        },
+        {
+          "id": "archer_e6",
+          "name": "无尽徘徊的巡礼",
+          "description": "回路连接的增伤上限提高1层，战技伤害无视20%防御力（第4箭与五箭总计按4层上限展示）",
+          "effects": [
+            {
+              "effect_type": "SkillDefIgnore",
+              "value": 0.2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "light_cones": [
+    {
+      "id": "dawn_burns_like_this",
+      "name": "黎明恰如此燃烧",
+      "base_attack": 688.0,
+      "base_hp": 953.0,
+      "base_def": 397.0,
+      "effects": [
+        {
+          "effect_type": "Speed",
+          "value": 12.0
+        },
+        {
+          "effect_type": "DefIgnore",
+          "value": 0.18
+        },
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "id": "ideal_burning_hell",
+      "name": "理想燃烧的地狱",
+      "base_attack": 582.0,
+      "base_hp": 953.0,
+      "base_def": 529.0,
+      "effects": [
+        {
+          "effect_type": "CritRate",
+          "value": 0.16
+        },
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.8
+        }
+      ]
+    }
+  ],
+  "relic_sets": [
+    {
+      "id": "sea_captain",
+      "name": "恶海逐波的船长",
+      "two_piece": {
+        "effect_type": "CritDmg",
+        "value": 0.16
+      },
+      "four_piece": [
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.48
+        }
+      ]
+    },
+    {
+      "id": "fairy_paradise",
+      "name": "妖精织梦的乐园",
+      "two_piece": {
+        "effect_type": "DamageBonus",
+        "value": 0.36
+      }
+    },
+    {
+      "id": "navigator_stars",
+      "name": "星如我见的领航员",
+      "four_piece": [
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.12
+        },
+        {
+          "effect_type": "SkillDamage",
+          "value": 0.54
+        },
+        {
+          "effect_type": "UltimateDamage",
+          "value": 0.54
+        }
+      ]
+    },
+    {
+      "id": "genius_stars",
+      "name": "繁星璀璨的天才",
+      "two_piece": {
+        "effect_type": "DamageBonus",
+        "value": 0.1
+      },
+      "four_piece": [
+        {
+          "effect_type": "DefIgnore",
+          "value": 0.1
+        }
+      ],
+      "conditional_four_piece": [
+        {
+          "condition": {
+            "type": "TargetHasWeakness",
+            "element": "Quantum"
+          },
+          "effect": {
+            "effect_type": "DefIgnore",
+            "value": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "id": "heaven_broadcast",
+      "name": "天国@直播间",
+      "two_piece": {
+        "effect_type": "CritDmg",
+        "value": 0.48
+      }
+    }
+  ],
+  "buff_sources": [
+    {
+      "id": "tingyun",
+      "name": "停云",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "tingyun_skill",
+          "name": "停云战技·鸣弦",
+          "description": "单体攻击力提高 (基于停云攻击力的25% + 50)",
+          "tags": [
+            "Basic",
+            "Skill",
+            "Ultimate",
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "Attack",
+            "ratio": 0.25,
+            "flat_bonus": 50.0
+          }
+        },
+        {
+          "id": "tingyun_ult",
+          "name": "停云终结技·庆云",
+          "description": "单体伤害提高 50%，持续 2 回合",
+          "tags": [
+            "Basic",
+            "Skill",
+            "Ultimate",
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.5
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "bronya",
+      "name": "布洛妮娅",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "bronya_skill",
+          "name": "布洛妮娅战技·作战部署",
+          "description": "解除负面效果，行动提前100%，伤害提高 66%",
+          "tags": [
+            "Basic",
+            "Skill",
+            "Ultimate",
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.66
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "bronya_ult",
+          "name": "布洛妮娅终结技·贝洛伯格进行曲",
+          "description": "全队攻击力提高 55%，暴击伤害提高 (基于布洛妮娅爆伤16% + 20%)",
+          "tags": [
+            "Basic",
+            "Skill",
+            "Ultimate",
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.55
+            },
+            {
+              "effect_type": "CritDmg",
+              "value": 0.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "CritDmg",
+            "ratio": 0.16,
+            "flat_bonus": 0.2
+          }
+        },
+        {
+          "id": "bronya_atk",
+          "name": "布洛妮娅·攻击强化",
+          "description": "我方全体攻击力提高15%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.15
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "bronya_dmg",
+          "name": "布洛妮娅·伤害强化",
+          "description": "我方全体造成的伤害提高10%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.1
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "ruan_mei",
+      "name": "阮梅",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "ruan_mei_skill",
+          "name": "阮梅战技·丝弦之韵",
+          "description": "全队伤害提高 32%，击破特攻提高 20%",
+          "tags": [
+            "Basic",
+            "Skill",
+            "Ultimate",
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.32
+            },
+            {
+              "effect_type": "BreakEffect",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "ruan_mei_ult",
+          "name": "阮梅终结技·万花嬉游记",
+          "description": "全队抗性穿透 25%，弱点击破效率提高",
+          "tags": [
+            "Basic",
+            "Skill",
+            "Ultimate",
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.25
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "ruan_mei_talent",
+          "name": "落烛照水燃",
+          "description": "使我方全体伤害提高36%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.36
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "ruan_mei_e1",
+          "name": "神经仿绣图（命座1）",
+          "description": "我方全体造成伤害时无视目标20%的防御力",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefIgnore",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "ruan_mei_e2",
+          "name": "芦前漫步（命座2）",
+          "description": "对被击破敌人攻击时，攻击力提高40%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.4
+            }
+          ],
+          "condition_description": "仅对处于击破状态的敌人生效",
+          "is_conditional": true,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "keli_dela",
+      "name": "刻律德菈",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "keli_military_merit",
+          "name": "军功",
+          "description": "攻击力提高，提高数值等同于刻律德菈攻击力的24%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "Attack",
+            "ratio": 0.24,
+            "flat_bonus": 0.0
+          }
+        },
+        {
+          "id": "keli_nobility",
+          "name": "爵位（升阶·覆盖军功）",
+          "description": "同时持有军功。战技暴击伤害提高72%、全属性抗性穿透提高10%、施放战技时触发奇袭",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "SkillCritDmg",
+              "value": 0.72
+            },
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.1
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "keli_conqueror",
+          "name": "征服者",
+          "description": "持有军功的队友速度提高20点",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Speed",
+              "value": 20.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "keli_e1",
+          "name": "夺走一切王冠（命座1）",
+          "description": "持有军功时无视目标16%防御力。若持有爵位，则奇袭复制战技额外无视20%防御力",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefIgnore",
+              "value": 0.16
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "keli_e2",
+          "name": "凝聚万众宏愿（命座2）",
+          "description": "持有军功的角色造成的伤害提高40%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.4
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "keli_e3",
+          "name": "征途只在，星辰大海（命座3）",
+          "description": "持有军功的角色全属性抗性穿透提高20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "sparkle",
+      "name": "花火",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "sparkle_skill",
+          "name": "梦游鱼",
+          "description": "使指定我方单体的暴击伤害提高 (基于花火24%暴击伤害+45%)",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "CritDmg",
+            "ratio": 0.24,
+            "flat_bonus": 0.45
+          }
+        },
+        {
+          "id": "sparkle_e3",
+          "name": "多重解答（命座3）",
+          "description": "梦游鱼的暴击伤害提高效果额外提高 (基于花火暴击伤害的30%)",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "CritDmg",
+            "ratio": 0.3,
+            "flat_bonus": 0.0
+          }
+        },
+        {
+          "id": "sparkle_talent",
+          "name": "一人千役",
+          "description": "敌方受到伤害提高效果额外提高18%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Vulnerability",
+              "value": 0.18
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "sparkle_ult",
+          "name": "叙述性诡计",
+          "description": "使敌方全体受到的伤害提高12%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Vulnerability",
+              "value": 0.12
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "sparkle_technique",
+          "name": "夜想曲",
+          "description": "我方全体的攻击力提高45%，全属性抗性穿透提高10%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.45
+            },
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.1
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "sparkle_e1",
+          "name": "悬置怀疑（命座1）",
+          "description": "我方目标攻击力提高40%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.4
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "sparkle_e2",
+          "name": "虚构无端（命座2）",
+          "description": "使敌方目标的防御力降低30%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefReduction",
+              "value": 0.3
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "xilian",
+      "name": "昔涟",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "xilian_bloom",
+          "name": "盛放吧，来世的乐土",
+          "description": "我方全体每造成1次伤害，都会再额外造成1次等同于原伤害24%的真实伤害",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.24
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "xilian_wish",
+          "name": "众愿啊，汇流如歌",
+          "description": "我方全体目标造成的伤害提高20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "xilian_triple",
+          "name": "三相的因果",
+          "description": "我方全体造成的伤害提高20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "xilian_poem",
+          "name": "此诗，献予一切生命",
+          "description": "根据输出角色和已选辅助角色自动/手动匹配诗篇",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [],
+          "condition_description": "诗篇效果在下方单独选择",
+          "is_conditional": true,
+          "enabled": true
+        },
+        {
+          "id": "xilian_e1",
+          "name": "十三种光彩，倒映明天（命座1）",
+          "description": "我方造成真实伤害倍率提高24%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.24
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "xilian_e2",
+          "name": "记忆，化作涟漪片片♪（命座2）",
+          "description": "使敌方目标的防御力降低20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefReduction",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "zhigeniao_qingge",
+      "name": "知更鸟•晴歌",
+      "category": "角色辅助",
+      "atmosphere_cap": 50.0,
+      "buffs": [
+        {
+          "id": "zhigeniao_wandering_sky",
+          "name": "巡游在无界的天空",
+          "description": "我方目标造成伤害时无视敌方目标15%+气氛值*0.5%防御力",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefIgnore",
+              "value": 0.15,
+              "atmosphere_value": 0.005
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_name": "知更鸟•晴歌"
+        },
+        {
+          "id": "zhigeniao_own_melody",
+          "name": "我们自成旋律",
+          "description": "我方造成的伤害提高30%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.3
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "zhigeniao_harmony",
+          "name": "扑翅雀跃的和声",
+          "description": "敌方全体受到的伤害分别提高16%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Vulnerability",
+              "value": 0.16
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "zhigeniao_off_key_atk",
+          "name": "偏离和弦·攻击",
+          "description": "攻击力数值提高等同于知更鸟•晴歌的生命上限的(16%+气氛值*0.4%)",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.0
+            }
+          ],
+          "condition_description": "与「偏离和弦·暴伤」二选一生效",
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "MaxHp",
+            "ratio": 0.16,
+            "flat_bonus": 0.0,
+            "atmosphere_ratio": 0.004
+          },
+          "source_name": "知更鸟•晴歌"
+        },
+        {
+          "id": "zhigeniao_off_key_cd",
+          "name": "偏离和弦·暴伤",
+          "description": "暴击伤害提高40%+气氛值*1.5%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.4,
+              "atmosphere_value": 0.015
+            }
+          ],
+          "condition_description": "与「偏离和弦·攻击」二选一生效",
+          "is_conditional": false,
+          "enabled": true,
+          "source_name": "知更鸟•晴歌"
+        },
+        {
+          "id": "zhigeniao_e1",
+          "name": "夏日离群飞鸟（命座1）",
+          "description": "我方造成真实伤害倍率提高22%+当前气氛值点数*0.2%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.22,
+              "atmosphere_value": 0.002
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_name": "知更鸟•晴歌"
+        },
+        {
+          "id": "zhigeniao_e2",
+          "name": "心似一片湖水（命座2）",
+          "description": "我方目标的全属性抗性穿透提高18%。气氛值上限提高20点",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.18
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "atmosphere_cap_bonus": 20.0
+        }
+      ]
+    },
+    {
+      "id": "kaituozhe_jiyi",
+      "name": "开拓者•记忆",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "kaituozhe_buddy",
+          "name": "伙伴！一起！",
+          "description": "我方全体的暴击伤害提高等同于开拓者•记忆暴击伤害的12%+24%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "source_based": {
+            "source_stat": "CritDmg",
+            "ratio": 0.12,
+            "flat_bonus": 0.24
+          },
+          "source_name": "开拓者•记忆"
+        },
+        {
+          "id": "kaituozhe_cheer",
+          "name": "迷迷的声援",
+          "description": "我方造成真实伤害倍率提高28%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.28
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "kaituozhe_magnet",
+          "name": "磁石与长链",
+          "description": "持有【迷迷的声援】的目标能量上限大于100点时，每超过10点，真实伤害倍率额外提高2%，最多提高20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.0,
+              "energy_cap_value": 0.002,
+              "energy_cap_threshold": 100.0,
+              "energy_cap_max": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "kaituozhe_e1",
+          "name": "现在的记叙者（命座1）",
+          "description": "持有【迷迷的声援】的我方目标暴击率提高10%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritRate",
+              "value": 0.1
+            }
+          ],
+          "condition_description": "需持有「迷迷的声援」",
+          "is_conditional": true,
+          "enabled": true
+        },
+        {
+          "id": "kaituozhe_e2",
+          "name": "缪斯的新舞伴（命座2）",
+          "description": "使能量上限为0的我方目标通过【迷迷的声援】造成的真实伤害倍率额外提高6%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "RealDamage",
+              "value": 0.06,
+              "energy_cap_zero_only": true
+            }
+          ],
+          "condition_description": "仅对能量上限为0的目标生效",
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "past_future",
+      "name": "过往未来",
+      "category": "辅助光锥",
+      "buffs": [
+        {
+          "id": "past_future_dmg",
+          "name": "旧日纸鸢",
+          "description": "造成的伤害提高32%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.32
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "eternal_love",
+      "name": "爱如此刻永恒",
+      "category": "辅助光锥",
+      "buffs": [
+        {
+          "id": "eternal_love_debuff",
+          "name": "约定",
+          "description": "敌方全体受到的伤害提高16%，我方全体的暴击伤害提高25.6%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Vulnerability",
+              "value": 0.16
+            },
+            {
+              "effect_type": "CritDmg",
+              "value": 0.256
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "starfire_silent",
+      "name": "星火悄然闪耀",
+      "category": "辅助光锥",
+      "buffs": [
+        {
+          "id": "starfire_silent_sprout",
+          "name": "萌芽",
+          "description": "我方全体造成的伤害无视目标20%的防御力",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefIgnore",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "gold_blood_era",
+      "name": "金血铭刻的时代",
+      "category": "辅助光锥",
+      "buffs": [
+        {
+          "id": "gold_blood_era_skill",
+          "name": "征服",
+          "description": "造成的战技伤害提高54%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "SkillDamage",
+              "value": 0.54
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "feixiang_fense",
+      "name": "飞向粉色的明天",
+      "category": "辅助光锥",
+      "buffs": [
+        {
+          "id": "feixiang_fense_stare",
+          "name": "凝望",
+          "description": "我方全体目标造成的伤害提高16%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.16
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "tosaka_rin",
+      "name": "远坂凛",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "tosaka_rin_star_furnace",
+          "name": "山脉震撼•明星之薪",
+          "description": "使敌方全体受到的伤害提高20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Vulnerability",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "tosaka_rin_gem_magic",
+          "name": "宝石魔术",
+          "description": "我方目标暴击伤害提高70%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.7
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "tosaka_rin_combo",
+          "name": "自在远坂流",
+          "description": "当输出角色为Archer时，获得300%攻击力的量子属性追加攻击",
+          "tags": [
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [],
+          "condition_description": "仅当输出角色为 Archer 生效；作为独立追加攻击结果展示",
+          "is_conditional": true,
+          "enabled": true
+        },
+        {
+          "id": "tosaka_rin_elegance",
+          "name": "秉持优雅",
+          "description": "若输出角色为Archer，攻击力提高150%，量子属性抗性穿透提高15%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 1.5
+            },
+            {
+              "effect_type": "ResistPenetration",
+              "value": 0.15
+            }
+          ],
+          "condition_description": "仅当输出角色为 Archer 生效",
+          "is_conditional": true,
+          "enabled": true
+        },
+        {
+          "id": "tosaka_rin_e2",
+          "name": "位面的旅行者（二命）",
+          "description": "我方全体造成的战技伤害为原伤害的130%；独立乘区，在战技伤害结算后生效",
+          "tags": [
+            "Skill"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "SkillFinalMultiplier",
+              "value": 0.3
+            }
+          ],
+          "condition_description": "独立最终乘区：仅作用于战技结果",
+          "is_conditional": true,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "qianyi_blade",
+      "name": "千冶•刃",
+      "category": "角色辅助",
+      "buffs": [
+        {
+          "id": "qianyi_blade_furnace",
+          "name": "骸骨当炉，血肉即薪",
+          "description": "使敌方目标防御力降低30%，受到的伤害提高50%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DefReduction",
+              "value": 0.3
+            },
+            {
+              "effect_type": "Vulnerability",
+              "value": 0.5
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "qianyi_blade_tempering",
+          "name": "万淬心",
+          "description": "我方目标造成的伤害提高50%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.5
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "qianyi_blade_nihility_ult",
+          "name": "万淬心•虚无终结技",
+          "description": "若输出角色为虚无命途，我方目标造成的终结技伤害提高75%",
+          "tags": [
+            "Ultimate"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "UltimateDamage",
+              "value": 0.75
+            }
+          ],
+          "condition_description": "仅当输出角色命途为虚无时生效",
+          "is_conditional": true,
+          "enabled": true
+        },
+        {
+          "id": "qianyi_blade_e1",
+          "name": "我殁之前，我仍未成形（一命）",
+          "description": "敌方全体全属性抗性降低20%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "ResistanceReduction",
+              "value": 0.2
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        },
+        {
+          "id": "qianyi_blade_e2",
+          "name": "心若死灰，而炉火未熄（二命）",
+          "description": "我方角色的终结技额外视为追加攻击；我方目标造成的追加攻击伤害提高75%",
+          "tags": [
+            "FollowUp"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "FollowUpDamage",
+              "value": 0.75
+            }
+          ],
+          "condition_description": "终结技同时获得终结技与追加攻击效果",
+          "is_conditional": true,
+          "enabled": true
+        },
+        {
+          "id": "qianyi_blade_e4",
+          "name": "锻打遗恨，后剑骨自成（四命）",
+          "description": "我方目标造成的伤害提高50%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.5
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "buff_relics": [
+    {
+      "id": "buff_relic_buzhou",
+      "name": "不老者的仙舟",
+      "category": "辅助遗器(二件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_buzhou_atk",
+          "name": "仙舟·攻击力",
+          "description": "我方全体在本场战斗中攻击力提高8%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.08
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_lusaka",
+      "name": "沉陆海域露莎卡",
+      "category": "辅助遗器(二件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_lusaka_atk",
+          "name": "露莎卡·攻击力",
+          "description": "出战角色攻击力提高12%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "AttackPercent",
+              "value": 0.12
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_pinocconi",
+      "name": "梦想之地匹诺康尼",
+      "category": "辅助遗器(二件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_pinocconi_dmg",
+          "name": "匹诺康尼·增伤",
+          "description": "我方角色造成的伤害提高10%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.1
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_star_city",
+      "name": "千星荟萃之城",
+      "category": "辅助遗器(二件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_star_city_cd",
+          "name": "千星城·暴击伤害",
+          "description": "我方全体暴击伤害提高12%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.12
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_olympus",
+      "name": "永恒之地翁法罗斯",
+      "category": "辅助遗器(二件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_olympus_spd",
+          "name": "翁法罗斯·速度",
+          "description": "我方全体速度提高8%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Speed",
+              "value": 8.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_broken_dragon",
+      "name": "折断的龙骨",
+      "category": "辅助遗器(二件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_broken_dragon_cd",
+          "name": "龙骨·暴击伤害",
+          "description": "我方全体暴击伤害提高10%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.1
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_messenger",
+      "name": "骇域漫游的信使",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_messenger_spd",
+          "name": "信使·速度",
+          "description": "我方全体速度提高12%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "Speed",
+              "value": 12.0
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_clockmaker",
+      "name": "机心戏梦的钟表匠",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_clockmaker_be",
+          "name": "钟表匠·击破特攻",
+          "description": "我方全体击破特攻提高30%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "BreakEffect",
+              "value": 0.3
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_smith",
+      "name": "叩问天工的名冶",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_smith_dmg",
+          "name": "名冶·助燃",
+          "description": "使我方全体造成的伤害增加15%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.15
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_valkyrie",
+      "name": "烈阳惊雷的女武神",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_valkyrie_cd",
+          "name": "女武神·暴击伤害",
+          "description": "我方全体暴击伤害提高15%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.15
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_diviner",
+      "name": "应天涉远的卜者",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_diviner_joy",
+          "name": "卜者·欢愉度",
+          "description": "使我方全体欢愉度提高10%，该效果无法叠加",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "GoodShow",
+              "value": 0.1
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true,
+          "max_stack": 1
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_savior",
+      "name": "再创天地的救世主",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_savior_dmg",
+          "name": "救世主·增伤",
+          "description": "我方全体造成的伤害提高15%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "DamageBonus",
+              "value": 0.15
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_priest",
+      "name": "重循苦旅的司铎",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_priest_cd",
+          "name": "司铎·暴击伤害",
+          "description": "使技能目标的暴击伤害提高36%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.36
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "id": "buff_relic_hermit",
+      "name": "自匿星芒的隐士",
+      "category": "辅助遗器(四件套)",
+      "buffs": [
+        {
+          "id": "buff_relic_hermit_cd",
+          "name": "隐士·暴击伤害",
+          "description": "我方目标暴击伤害提高15%",
+          "tags": [
+            "AllDamage"
+          ],
+          "damage_types": [
+            "Direct",
+            "Dot",
+            "Break",
+            "SuperBreak"
+          ],
+          "effects": [
+            {
+              "effect_type": "CritDmg",
+              "value": 0.15
+            }
+          ],
+          "is_conditional": false,
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "poems": [
+    {
+      "id": "poem_all_life",
+      "name": "此诗，献予一切生命",
+      "effects": [
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.4
+        }
+      ]
+    },
+    {
+      "id": "poem_creation",
+      "name": "献予「创世」之诗",
+      "effects": [],
+      "gold_spawn_ids": [
+        "kaituozhe"
+      ]
+    },
+    {
+      "id": "poem_romance",
+      "name": "献予「浪漫」之诗",
+      "effects": [
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.72
+        },
+        {
+          "effect_type": "DefIgnore",
+          "value": 0.36
+        }
+      ],
+      "gold_spawn_ids": [
+        "aglay"
+      ]
+    },
+    {
+      "id": "poem_gate",
+      "name": "献予「门径」之诗",
+      "effects": [
+        {
+          "effect_type": "DefIgnore",
+          "value": 0.12
+        }
+      ],
+      "gold_spawn_ids": [
+        "tibao"
+      ]
+    },
+    {
+      "id": "poem_strife",
+      "name": "献予「纷争」之诗",
+      "effects": [
+        {
+          "effect_type": "CritDmg",
+          "value": 2.0
+        }
+      ],
+      "gold_spawn_ids": [
+        "wandi"
+      ]
+    },
+    {
+      "id": "poem_life_death",
+      "name": "献予「生死」之诗",
+      "effects": [],
+      "gold_spawn_ids": [
+        "xiadie"
+      ]
+    },
+    {
+      "id": "poem_reason",
+      "name": "献予「理性」之诗",
+      "effects": [
+        {
+          "effect_type": "AttackPercent",
+          "value": 0.6
+        },
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.4
+        }
+      ],
+      "gold_spawn_ids": [
+        "nakexia"
+      ]
+    },
+    {
+      "id": "poem_sky",
+      "name": "献予「天空」之诗",
+      "effects": [],
+      "gold_spawn_ids": [
+        "fengjin"
+      ]
+    },
+    {
+      "id": "poem_trickery",
+      "name": "献予「诡计」之诗",
+      "effects": [
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.36
+        },
+        {
+          "effect_type": "DefReduction",
+          "value": 0.2
+        },
+        {
+          "effect_type": "DefReduction",
+          "value": 0.12
+        }
+      ],
+      "gold_spawn_ids": [
+        "saifeier"
+      ]
+    },
+    {
+      "id": "poem_world_bearing",
+      "name": "献予「负世」之诗",
+      "effects": [
+        {
+          "effect_type": "CritDmg",
+          "value": 0.36
+        },
+        {
+          "effect_type": "CritRate",
+          "value": 0.16
+        }
+      ],
+      "gold_spawn_ids": [
+        "baiE"
+      ],
+      "extra_multiplier": 10.0,
+      "extra_count": 5
+    },
+    {
+      "id": "poem_ocean",
+      "name": "献予「海洋」之诗",
+      "effects": [
+        {
+          "effect_type": "DamageBonus",
+          "value": 1.2
+        }
+      ],
+      "gold_spawn_ids": [
+        "haisuoyin"
+      ]
+    },
+    {
+      "id": "poem_law",
+      "name": "献予「律法」之诗",
+      "effects": [
+        {
+          "effect_type": "CritDmg",
+          "value": 0.3
+        }
+      ],
+      "gold_spawn_ids": [
+        "keli_dela"
+      ]
+    },
+    {
+      "id": "poem_time",
+      "name": "献予「岁月」之诗",
+      "effects": [
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.18
+        }
+      ],
+      "gold_spawn_ids": [
+        "changyeyue"
+      ]
+    },
+    {
+      "id": "poem_earth",
+      "name": "献予「大地」之诗",
+      "effects": [
+        {
+          "effect_type": "DamageBonus",
+          "value": 0.24
+        }
+      ],
+      "gold_spawn_ids": [
+        "danheng_teng"
+      ]
+    },
+    {
+      "id": "poem_true_self",
+      "name": "献予「真我」之诗",
+      "effects": [],
+      "gold_spawn_ids": [
+        "xilian"
+      ]
+    }
+  ],
+  "golden_elders": [
+    "昔涟",
+    "缇宝",
+    "刻律德菈",
+    "长夜月",
+    "丹恒·腾荒",
+    "海瑟音",
+    "风堇",
+    "白厄",
+    "那刻夏",
+    "阿格莱雅",
+    "万敌",
+    "遐蝶",
+    "赛飞儿",
+    "开拓者·记忆"
+  ],
+  "main_stat_options": {
+    "球": [
+      {
+        "stat_type": "DamageBonus",
+        "value": 0.388
+      },
+      {
+        "stat_type": "AtkPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "HpPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "DefPercent",
+        "value": 0.54
+      }
+    ],
+    "绳": [
+      {
+        "stat_type": "AtkPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "EnergyRegen",
+        "value": 0.194
+      },
+      {
+        "stat_type": "BreakEffect",
+        "value": 0.648
+      },
+      {
+        "stat_type": "HpPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "DefPercent",
+        "value": 0.54
+      }
+    ],
+    "身体": [
+      {
+        "stat_type": "CritRate",
+        "value": 0.324
+      },
+      {
+        "stat_type": "CritDmg",
+        "value": 0.648
+      },
+      {
+        "stat_type": "AtkPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "HpPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "DefPercent",
+        "value": 0.54
+      },
+      {
+        "stat_type": "HealingBonus",
+        "value": 0.346
+      }
+    ],
+    "鞋": [
+      {
+        "stat_type": "AtkPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "Speed",
+        "value": 25.0
+      },
+      {
+        "stat_type": "HpPercent",
+        "value": 0.432
+      },
+      {
+        "stat_type": "DefPercent",
+        "value": 0.54
+      }
+    ]
+  },
+  "fixed_main_stats": {
+    "头": {
+      "stat_type": "HpFlat",
+      "value": 705.0
+    },
+    "手": {
+      "stat_type": "AtkFlat",
+      "value": 352.0
+    }
+  }
+}
